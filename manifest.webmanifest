@@ -1,0 +1,1 @@
+{"name": "Sổ tay HSK2", "short_name": "HSK2", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#0b6e55", "theme_color": "#0b6e55", "lang": "vi", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
